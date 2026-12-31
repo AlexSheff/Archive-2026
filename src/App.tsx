@@ -214,14 +214,6 @@ export default function App() {
 
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <a
-              href={AUTHOR.siteUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-[var(--text-primary)] hover:text-[var(--accent-primary)]"
-            >
-              GitHub Pages <ArrowUpRight className="h-3 w-3" />
-            </a>
-            <a
               href={AUTHOR.githubUrl}
               target="_blank"
               rel="noopener noreferrer"

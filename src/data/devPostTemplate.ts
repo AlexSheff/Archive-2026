@@ -20,11 +20,11 @@ export function getArchiveCounts() {
 export function buildDevPostMarkdown(options: DevPostOptions): string {
   const counts = getArchiveCounts();
   const demoLine = options.demoUrl.trim()
-    ? `Live archive (GitHub Pages): [${options.demoUrl.trim()}](${options.demoUrl.trim()})`
-    : `Live archive (GitHub Pages): [${AUTHOR.siteUrl}](${AUTHOR.siteUrl})`;
+    ? `Live archive: [${options.demoUrl.trim()}](${options.demoUrl.trim()})`
+    : 'Live archive: _[Paste your deployed URL after publishing to GitHub Pages or AI Studio]_';
   const repoLine = options.repoUrl.trim()
     ? `Repository: [${options.repoUrl.trim()}](${options.repoUrl.trim()})`
-    : `Repository: [${AUTHOR.repoUrl}](${AUTHOR.repoUrl}) · Profile: [${AUTHOR.githubUrl}](${AUTHOR.githubUrl})`;
+    : `GitHub profile: [${AUTHOR.githubUrl}](${AUTHOR.githubUrl}) — _[Paste your public repository URL after pushing]_`;
 
   const prizeSection = options.includePrizeNote
     ? `\n## Prize Categories\n\nI am not submitting to a specific partner prize category (Snowflake, Solana, or Google AI). This project is intentionally static-first with zero backend, zero API keys, and zero external runtime dependencies.\n`

@@ -51,8 +51,8 @@ function buildCoverSvg(): string {
 }
 
 export function DevPostView() {
-  const [demoUrl, setDemoUrl] = useState(AUTHOR.siteUrl);
-  const [repoUrl, setRepoUrl] = useState(AUTHOR.repoUrl);
+  const [demoUrl, setDemoUrl] = useState('');
+  const [repoUrl, setRepoUrl] = useState('');
   const [includePrizeNote, setIncludePrizeNote] = useState(true);
   const [copied, setCopied] = useState(false);
   const [downloadMessage, setDownloadMessage] = useState('');

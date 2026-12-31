@@ -6,11 +6,11 @@ Built for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/c
 
 ## Live Links
 
-- **Archive 2026 (GitHub Pages):** https://alexsheff.github.io/archive-2026/ *(update the slug if published under a different repository name)*
 - **GitHub Profile:** https://github.com/AlexSheff
 - **DEV.to Post Draft:** [`DEV_POST_2026.md`](./DEV_POST_2026.md)
+- **Archive 2026 Site:** *Not yet deployed to GitHub Pages. Push this repository to GitHub (e.g., `AlexSheff/archive-2026`), enable GitHub Pages on the built `dist/` folder, and then add your live URL here.*
 
-### Other Verified 2026 Deployments on GitHub Pages
+### Verified 2026 Deployments on GitHub Pages
 
 - **Neuromicon ArtMaze** (1,149-room WebXR / desktop gallery): https://alexsheff.github.io/Neuromicon-ArtMaze/
 - **dumarescue** (Dumaguete Emergency Contacts PWA): https://alexsheff.github.io/dumarescue/
