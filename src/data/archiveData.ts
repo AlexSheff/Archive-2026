@@ -293,22 +293,26 @@ export const ARCHIVE_ENTRIES: ArchiveEntry[] = [
   // 02. Neuromicon
   {
     accession: 'ARC-07',
-    title: 'Neuromicon ArtMaze (1,149-Room WebXR Gallery)',
+    title: 'Neuromicon ArtMaze (25-Room WebXR Gallery / 1,149 Concept)',
     track: 'neuromicon',
     stage: 'shipped',
     period: '2026',
     summary:
-      'Deployed a 1,149-room WebXR and desktop virtual gallery on GitHub Pages — a conceptual shift from flat screens to spatial exhibition.',
+      'Deployed a WebXR and desktop virtual gallery on GitHub Pages with 25 built rooms inside a broader 1,149-room spatial gallery concept.',
     details: [
-      'Built for WebXR (Meta Quest 2) and desktop browsers as a static site.',
-      'Anchored inside the broader Neuromicon philosophy and art ecosystem.',
+      '25 rooms built and navigable in WebXR (Meta Quest 2) and desktop browsers as a static site.',
+      'Broader architectural concept organizes interconnected spaces around 1,149 rooms.',
     ],
     honestNote:
-      'A fully realized interactive environment across all planned spaces remains ongoing.',
+      'Expanding beyond the initial 25 built rooms into a fully realized environment remains ongoing.',
     links: [
       {
         label: 'Visit ArtMaze',
         url: 'https://alexsheff.github.io/Neuromicon-ArtMaze/',
+      },
+      {
+        label: 'Repository',
+        url: 'https://github.com/AlexSheff/Neuromicon-ArtMaze',
       },
     ],
     repoName: 'Neuromicon-ArtMaze',
@@ -329,7 +333,7 @@ export const ARCHIVE_ENTRIES: ArchiveEntry[] = [
       'Languages: Russian, English, and Visayan (produced with Suno AI, Meta AudioCraft/MusicGen, and Udio).',
     ],
     honestNote:
-      'This archive is scoped to 2026 only. The source review reports a combined 2025–2026 total (12+ albums) without per-album release dates, so the combined total is omitted rather than estimating a 2026-only count. Sustainable audience income remains an open goal.',
+      'This archive covers 2026 releases only; individual album release dates were not itemized in the source review. Sustainable audience income remains an open goal.',
     featured: true,
     publicArtifact: true,
   },
@@ -458,17 +462,17 @@ export const ARCHIVE_ENTRIES: ArchiveEntry[] = [
   },
   {
     accession: 'ARC-16',
-    title: 'izi.TRAVEL Audio Tours & Unity Point Dumaguete',
+    title: 'Unity Point Dumaguete & Local Design Work',
     track: 'cinema-culture',
     stage: 'shipped',
     period: 'August 2026',
     monthStart: 8,
     monthEnd: 8,
     summary:
-      'Created and curated audio-guided walking and travel tours for Dumaguete and Negros Oriental alongside the Unity Point meetup hub at Press Club Boulevard.',
+      'Coordinated the Unity Point Dumaguete meetup hub at Press Club Boulevard alongside print identity work for local film festival partners.',
     details: [
-      'Published local heritage and city-walk audio guides on izi.TRAVEL.',
-      'Paired with personal print identity work: business cards for Calvin T. Yost (June 2026) and Dr. Raymond McKnight (August 2026).',
+      'Unity Point Dumaguete meetup hub at Press Club Boulevard (August 2026).',
+      'Designed personal business cards for Calvin T. Yost (June 2026) and Dr. Raymond McKnight (August 2026).',
     ],
   },
   {
@@ -640,17 +644,6 @@ export const ARCHIVE_ENTRIES: ArchiveEntry[] = [
   },
 
   // 07. Closed, Paused, Merged & Separated Initiatives (Honest Ledger)
-  {
-    accession: 'ARC-28',
-    title: 'UMKA / Waste2Energy',
-    track: 'business-focus',
-    stage: 'closed',
-    period: 'Archived March 2026',
-    monthStart: 3,
-    monthEnd: 3,
-    summary: 'Formally closed and archived in March 2026.',
-    details: ['Decision documented clearly to free focus for higher-leverage work.'],
-  },
   {
     accession: 'ARC-29',
     title: 'Good Project',
@@ -952,6 +945,15 @@ export const STATIC_VERIFIED_REPOS: StaticRepoRecord[] = [
     languageHint: 'Docs / Research',
     summary:
       'Ideas and research hub covering ethical OS, social protocols, and meta-ecosystems.',
+    source: 'Public GitHub Index',
+    stage: 'research',
+  },
+  {
+    name: 'Obsidian-Local-LLM-Pipeline',
+    url: 'https://github.com/AlexSheff/Obsidian-Local-LLM-Pipeline',
+    languageHint: 'Python / Local LLM',
+    summary:
+      'Offline, privacy-first Obsidian knowledge base organizer using local LLMs.',
     source: 'Public GitHub Index',
     stage: 'research',
   },

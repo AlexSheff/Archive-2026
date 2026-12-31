@@ -219,10 +219,10 @@ export function OverviewView({ onSelectEntry, onNavigate }: OverviewViewProps) {
           </div>
           <div>
             <p className="font-serif text-3xl sm:text-4xl font-semibold tabular-nums text-[var(--text-primary)]">
-              1,149
+              25 / 1,149
             </p>
             <p className="mt-1 text-xs text-[var(--text-secondary)]">
-              WebXR rooms in Neuromicon ArtMaze
+              Built WebXR rooms / ArtMaze concept
             </p>
           </div>
           <div>
@@ -373,10 +373,9 @@ export function OverviewView({ onSelectEntry, onNavigate }: OverviewViewProps) {
               Note on scope
             </p>
             <p>
-              The source review was compiled on December 25, 2026 before the
-              calendar year ended. This edition focuses strictly on 2026 work;
-              where the review combined 2025–2026 counts without item-level
-              dates, prior-year totals are omitted rather than estimated.
+              Compiled on December 25, 2026 before the calendar year ended. This
+              archive includes verified 2026 work only; prior-year totals and
+              archived earlier initiatives are excluded.
             </p>
           </div>
         </aside>
