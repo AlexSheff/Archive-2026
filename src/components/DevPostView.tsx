@@ -242,7 +242,7 @@ export function DevPostView() {
                 type="url"
                 value={demoUrl}
                 onChange={(event) => setDemoUrl(event.target.value)}
-                placeholder="https://alexsheff.github.io/archive-2026/"
+                placeholder="https://alexsheff.github.io/Archive-2026/"
                 className="w-full h-10 bg-[var(--bg-canvas)] hairline-all px-3 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent-primary)]"
               />
             </div>
@@ -259,7 +259,7 @@ export function DevPostView() {
                 type="url"
                 value={repoUrl}
                 onChange={(event) => setRepoUrl(event.target.value)}
-                placeholder="https://github.com/AlexSheff/archive-2026"
+                placeholder="https://github.com/AlexSheff/Archive-2026"
                 className="w-full h-10 bg-[var(--bg-canvas)] hairline-all px-3 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent-primary)]"
               />
             </div>

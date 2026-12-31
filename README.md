@@ -6,9 +6,10 @@ Built for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/c
 
 ## Live Links
 
+- **Archive 2026 (GitHub Pages):** https://alexsheff.github.io/Archive-2026/
+- **Repository:** https://github.com/AlexSheff/Archive-2026
 - **GitHub Profile:** https://github.com/AlexSheff
 - **DEV.to Post Draft:** [`DEV_POST_2026.md`](./DEV_POST_2026.md)
-- **Archive 2026 Site:** *Not yet deployed to GitHub Pages. Push this repository to GitHub (e.g., `AlexSheff/archive-2026`), enable GitHub Pages on the built `dist/` folder, and then add your live URL here.*
 
 ### Verified 2026 Deployments on GitHub Pages
 
@@ -36,7 +37,9 @@ npm install
 npm run build
 ```
 
-Vite is configured with `base: './'` so the contents of `dist/` can be deployed directly to GitHub Pages (project subpath or custom domain) without broken asset paths.
+Vite is configured with `base: './'` so the contents of `dist/` work cleanly on GitHub Pages subpaths (`/Archive-2026/`).
+
+In GitHub repository **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions**. The included `.github/workflows/deploy-pages.yml` builds and publishes `dist/` automatically on pushes to `main` (serving the repository root directly results in a blank page because browsers cannot run unbuilt `/src/main.tsx`).
 
 ## License
 

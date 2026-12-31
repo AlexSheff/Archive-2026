@@ -20,7 +20,7 @@ Where my source review combined totals across 2025 and 2026 without per-item dat
 
 ## Demo
 
-Live archive: _[Paste your deployed URL after publishing to GitHub Pages or AI Studio]_
+Live archive (GitHub Pages): [https://alexsheff.github.io/Archive-2026/](https://alexsheff.github.io/Archive-2026/)
 
 Key views inside the archive:
 - **Overview** — 2026 editorial essay, verified facts strip, maturity audit chart, UUCP Film Fest Season 2 → 3 comparison, cataloged 2026 works & whitepapers index, and 2027 commitments.
@@ -33,7 +33,7 @@ _[Attach 2–3 screenshots or a short screen recording here before publishing.]_
 
 ## Code
 
-GitHub profile: [https://github.com/AlexSheff](https://github.com/AlexSheff) — _[Paste your public repository URL after pushing]_
+Repository: [https://github.com/AlexSheff/Archive-2026](https://github.com/AlexSheff/Archive-2026) · Profile: [https://github.com/AlexSheff](https://github.com/AlexSheff)
 
 Selected 2026 open-source repositories and live GitHub Pages deployments referenced in this archive:
 - `Neuromicon-ArtMaze` — 1,149-room WebXR / desktop virtual gallery ([live on GitHub Pages](https://alexsheff.github.io/Neuromicon-ArtMaze/))
