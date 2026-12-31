@@ -1,0 +1,6 @@
+{
+  "name": "Archive 2026 — Alexander Chukashev",
+  "description": "Personal 2026 archival monograph and interactive project index of Alexander Chukashev (AlexSheff): AI systems, Neuromicon, UUCP Film Fest, essays, R&D, and open-source work.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
