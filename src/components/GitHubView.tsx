@@ -42,6 +42,7 @@ export function GitHubView() {
   const [query, setQuery] = useState('');
   const [sortBy, setSortBy] = useState<'updated' | 'stars' | 'name'>('updated');
   const [hideForks, setHideForks] = useState(true);
+  const [only2026, setOnly2026] = useState(true);
 
   const loadLiveGitHub = useCallback(async () => {
     setFetchState('loading');
@@ -110,6 +111,7 @@ export function GitHubView() {
     return repos
       .filter((repo) => {
         if (hideForks && repo.fork) return false;
+        if (only2026 && !repo.pushed_at.startsWith('2026')) return false;
         if (!q) return true;
         return (
           repo.name.toLowerCase().includes(q) ||
@@ -124,7 +126,7 @@ export function GitHubView() {
           new Date(b.pushed_at).getTime() - new Date(a.pushed_at).getTime()
         );
       });
-  }, [repos, query, sortBy, hideForks]);
+  }, [repos, query, sortBy, hideForks, only2026]);
 
   const filteredStaticRepos = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -137,10 +139,19 @@ export function GitHubView() {
     );
   }, [query]);
 
+  const activeScopedRepos = useMemo(
+    () =>
+      repos.filter((repo) => {
+        if (hideForks && repo.fork) return false;
+        if (only2026 && !repo.pushed_at.startsWith('2026')) return false;
+        return true;
+      }),
+    [repos, hideForks, only2026],
+  );
+
   const languageBreakdown = useMemo(() => {
     const counts = new Map<string, number>();
-    const activeSet = hideForks ? repos.filter((r) => !r.fork) : repos;
-    for (const repo of activeSet) {
+    for (const repo of activeScopedRepos) {
       const lang = repo.language ?? 'Unspecified';
       counts.set(lang, (counts.get(lang) ?? 0) + 1);
     }
@@ -148,15 +159,12 @@ export function GitHubView() {
       .map(([language, count]) => ({ language, count }))
       .sort((a, b) => b.count - a.count)
       .slice(0, 7);
-  }, [repos, hideForks]);
+  }, [activeScopedRepos]);
 
   const totalLiveStars = useMemo(
     () =>
-      (hideForks ? repos.filter((r) => !r.fork) : repos).reduce(
-        (sum, repo) => sum + repo.stargazers_count,
-        0,
-      ),
-    [repos, hideForks],
+      activeScopedRepos.reduce((sum, repo) => sum + repo.stargazers_count, 0),
+    [activeScopedRepos],
   );
 
   const pushedIn2026 = useMemo(
@@ -329,6 +337,16 @@ export function GitHubView() {
 
         {fetchState === 'live' && (
           <div className="flex flex-wrap items-center gap-3">
+            <label className="inline-flex items-center gap-2 text-xs text-[var(--text-secondary)] cursor-pointer">
+              <input
+                type="checkbox"
+                checked={only2026}
+                onChange={(event) => setOnly2026(event.target.checked)}
+                className="accent-[var(--accent-primary)]"
+              />
+              <span>2026 only</span>
+            </label>
+
             <label className="inline-flex items-center gap-2 text-xs text-[var(--text-secondary)] cursor-pointer">
               <input
                 type="checkbox"

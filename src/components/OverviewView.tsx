@@ -235,10 +235,10 @@ export function OverviewView({ onSelectEntry, onNavigate }: OverviewViewProps) {
           </div>
           <div>
             <p className="font-serif text-3xl sm:text-4xl font-semibold tabular-nums text-[var(--text-primary)]">
-              12+ / 9
+              {stageCounts.find((s) => s.id === 'shipped')?.count ?? 0}
             </p>
             <p className="mt-1 text-xs text-[var(--text-secondary)]">
-              Released albums & named Medium essays
+              Shipped & deployed records in 2026
             </p>
           </div>
         </div>
@@ -374,8 +374,9 @@ export function OverviewView({ onSelectEntry, onNavigate }: OverviewViewProps) {
             </p>
             <p>
               The source review was compiled on December 25, 2026 before the
-              calendar year ended. The 12+ Neuromicon albums span 2025–2026,
-              and the Medium essay series spans December 2025 through July 2026.
+              calendar year ended. This edition focuses strictly on 2026 work;
+              where the review combined 2025–2026 counts without item-level
+              dates, prior-year totals are omitted rather than estimated.
             </p>
           </div>
         </aside>
@@ -661,7 +662,7 @@ export function OverviewView({ onSelectEntry, onNavigate }: OverviewViewProps) {
           {/* Medium Essays */}
           <div className="lg:col-span-7">
             <h3 className="font-sans text-sm font-semibold text-[var(--text-primary)] pb-3 hairline-b">
-              Medium essays ({AUTHOR.mediumHandle} · Dec 2025 – Jul 2026)
+              Medium essays ({AUTHOR.mediumHandle} · 2026 series through July)
             </h3>
             <ol className="divide-y divide-[var(--border-hairline)]">
               {NAMED_ESSAYS.map((essay, idx) => (
@@ -678,13 +679,17 @@ export function OverviewView({ onSelectEntry, onNavigate }: OverviewViewProps) {
                 </li>
               ))}
             </ol>
+            <p className="mt-3 text-xs leading-relaxed text-[var(--text-muted)]">
+              Note: Per-essay dates were not itemized in the December 25 review;
+              this archive counts only the 2026 series activity.
+            </p>
           </div>
 
           {/* Albums + Whitepapers */}
           <div className="lg:col-span-5 space-y-10">
             <div>
               <h3 className="font-sans text-sm font-semibold text-[var(--text-primary)] pb-3 hairline-b">
-                Named Neuromicon albums (of 12+ released)
+                Named Neuromicon albums (2026 review)
               </h3>
               <ul className="divide-y divide-[var(--border-hairline)] text-sm">
                 {NAMED_ALBUMS.map((album) => (

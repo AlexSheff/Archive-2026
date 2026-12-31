@@ -86,6 +86,8 @@ export const AUTHOR = {
   compiledTime: '3:23 PM PST',
   githubUrl: 'https://github.com/AlexSheff',
   githubUser: 'AlexSheff',
+  siteUrl: 'https://alexsheff.github.io/archive-2026/',
+  repoUrl: 'https://github.com/AlexSheff/archive-2026',
   mediumHandle: '@alex42ff',
   challengeUrl: 'https://dev.to/challenges/new-year-2026-12-30',
   thesis: 'From Exploring Possibilities to Building My Own Systems',
@@ -108,7 +110,7 @@ export const TRACKS: TrackMeta[] = [
     label: 'Neuromicon — Philosophy, Media & World-Building',
     shortLabel: 'Neuromicon',
     description:
-      'A multi-layered transmedia system spanning philosophy, 12+ music albums, WebXR spatial gallery, and audiovisual tools.',
+      'A multi-layered transmedia system spanning philosophy, music releases, WebXR spatial gallery, and audiovisual tools.',
   },
   {
     id: 'cinema-culture',
@@ -315,19 +317,19 @@ export const ARCHIVE_ENTRIES: ArchiveEntry[] = [
   },
   {
     accession: 'ARC-08',
-    title: 'Neuromicon Discography (12+ Albums)',
+    title: 'Neuromicon Music Releases (2026)',
     track: 'neuromicon',
     stage: 'shipped',
-    period: '2025 – 2026',
+    period: '2026',
     summary:
-      'Released over 12 albums across Apple Music, Spotify, and YouTube under the artist name Neuromicon, distributed via RouteNote.',
+      'Continued releasing albums under the artist name Neuromicon across Apple Music, Spotify, and YouTube (distributed via RouteNote).',
     details: [
-      'Named releases include Neuromicon, Academia Shadows, Созидатели мира, and Human Dreams.',
+      'Named catalog titles referenced in the 2026 review: Neuromicon, Academia Shadows, Созидатели мира, and Human Dreams.',
       'Styles span electronic, phonk, dark blues, R&B, ambient, shamanic throat-singing, and spoken word.',
       'Languages: Russian, English, and Visayan (produced with Suno AI, Meta AudioCraft/MusicGen, and Udio).',
     ],
     honestNote:
-      'Building a sustainable audience generating regular income remains an open goal.',
+      'This archive is scoped to 2026 only. The source review reports a combined 2025–2026 total (12+ albums) without per-album release dates, so the combined total is omitted rather than estimating a 2026-only count. Sustainable audience income remains an open goal.',
     featured: true,
     publicArtifact: true,
   },
@@ -491,15 +493,17 @@ export const ARCHIVE_ENTRIES: ArchiveEntry[] = [
     title: 'Medium Philosophical & Technical Essays (@alex42ff)',
     track: 'essays-papers',
     stage: 'shipped',
-    period: 'December 2025 – July 2026',
+    period: '2026 (through July)',
     monthStart: 1,
     monthEnd: 7,
     summary:
-      'Published nine named essays examining human-code fusion, cosmology, agency, and evolving systems.',
+      'Published philosophical and technical essays in 2026 examining human-code fusion, cosmology, agency, and evolving systems.',
     details: [
       'Topics span synthetic humanity, digital proxies, equilibrium, and cosmological self-assembly.',
-      'Full list cataloged in the Essays index of this archive.',
+      'Titles referenced in the 2026 review are listed in the Essays index.',
     ],
+    honestNote:
+      'Individual publication dates were not itemized in the source review; the archive covers the 2026 portion of the series through July 2026 only.',
     publicArtifact: true,
   },
   {
@@ -730,47 +734,47 @@ export const NAMED_ESSAYS: NamedEssay[] = [
   {
     title: 'HOMO SYNTHETICUS: AN ESSAY ON THE FUSION OF FLESH AND CODE',
     platform: 'Medium (@alex42ff)',
-    period: 'Dec 2025 – Jul 2026',
+    period: '2026 series (thru Jul)',
   },
   {
     title: "The Eternal Architect: A Meta-Physical Interpretation of Neo's Choice",
     platform: 'Medium (@alex42ff)',
-    period: 'Dec 2025 – Jul 2026',
+    period: '2026 series (thru Jul)',
   },
   {
     title: 'The Age of the Digital Proxy',
     platform: 'Medium (@alex42ff)',
-    period: 'Dec 2025 – Jul 2026',
+    period: '2026 series (thru Jul)',
   },
   {
     title: 'The Universe as a Chemical Laboratory',
     platform: 'Medium (@alex42ff)',
-    period: 'Dec 2025 – Jul 2026',
+    period: '2026 series (thru Jul)',
   },
   {
     title: 'Escape2Reality',
     platform: 'Medium (@alex42ff)',
-    period: 'Dec 2025 – Jul 2026',
+    period: '2026 series (thru Jul)',
   },
   {
     title: 'The Synthesized Equilibrium',
     platform: 'Medium (@alex42ff)',
-    period: 'Dec 2025 – Jul 2026',
+    period: '2026 series (thru Jul)',
   },
   {
     title: 'The Universe That Builds Itself',
     platform: 'Medium (@alex42ff)',
-    period: 'Dec 2025 – Jul 2026',
+    period: '2026 series (thru Jul)',
   },
   {
     title: 'Dark Matter, Matter, and Black Holes as Different States of a Single Cosmological Process',
     platform: 'Medium (@alex42ff)',
-    period: 'Dec 2025 – Jul 2026',
+    period: '2026 series (thru Jul)',
   },
   {
     title: 'The Neural Braid',
     platform: 'Medium (@alex42ff)',
-    period: 'Dec 2025 – Jul 2026',
+    period: '2026 series (thru Jul)',
   },
 ];
 
